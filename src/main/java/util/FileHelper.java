@@ -46,6 +46,24 @@ public class FileHelper {
         return result;
     }
 
+    public static int[] readIntoArray_Int(String fileName, int numLines) {
+
+        int[] result = new int[numLines];
+
+        try {
+            Scanner scanner = new Scanner(new File(PATH_TO_INPUT_FILES + fileName));
+
+            for (int i = 0; i < numLines; i++) {
+                result[i] = scanner.nextInt();
+            }
+
+        } catch (FileNotFoundException e) {
+            System.out.println("[ERROR] FileNotFoundException while looking for file: " + fileName);
+        }
+
+        return result;
+    }
+
     public static int[][] readIntoArray_Int_2D(String fileName, int numLines, String lineSplitter) {
 
         int[][] array = new int[numLines][];

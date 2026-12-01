@@ -2,13 +2,12 @@
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⭐⚪⚪⚪⚪      | ⭐⚪⚪⚪⚪    |
-| **Fun**         | ⭐⚪⚪⚪⚪      | ⭐⚪⚪⚪⚪   |
-| **Description** |             |            |
-| **Method**      | 🎄          | 🎄         |
-| **Trip-Ups**    |             |            |
-|                 | 🎵 *X - Y*  | 🎵 *X - Y* |
-|                 |             |            |
+| **Difficulty**  | ⭐⭐⚪⚪⚪      | ⭐⭐⚪⚪⚪    |
+| **Fun**         | ⭐⭐⭐⚪⚪      | ⭐⭐⭐⚪⚪   |
+| **Description** | Given a list of IDs, find the 3 most common IDs in the list.            | Find the 3 LEAST common IDs in the list.           |
+| **Method**      | Just a basic map   | |
+| **Trip-Ups**    | I'm rusty!! I debugged for a few mins before realizing I'd set the practice input to only use the first 10 lines. :P Tee hee.           |            |
+|                 | Merry Christmas and happy Advent of Code!! I am so excited to be doing this again, it's my favorite time of year! <3            | I thought that the Part 2 spin would be to find the 30 most common IDs, but they flipped the sign on me.           |
 
 ### Introduction
 
@@ -65,3 +64,11 @@ Analyze your list of IDs. **What do you get if you multiply together the three I
 ***
 
 ### Part Two
+
+That worked perfectly! The Elves quickly locate all the contraptions, apparatuses, and gizmos they need.
+
+While they're loaded onto the train, you go to help the Elves looking for the remaining three types of things they need: thingamabobs, thingamajigs, and screws. One of the Elves vaguely recalls her grandfather complaining about how he had to walk all the way across the shed every time he needed a thingamajig, thingamabob, or a screw, since there were always so few containers of each.
+
+This time, you'll need to identify the three least common IDs in the list. In the example list above, the three least common IDs are 45, 78, and 55; **these multiply together to produce 193050.**
+
+Analyze your list of IDs again. What do you get if you multiply together **the three IDs which appear least often?**

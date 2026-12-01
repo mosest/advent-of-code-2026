@@ -24,22 +24,22 @@ public class Day1Tests {
         int actual = new Day1(USING_PUZZLE_INPUT)
                 .part1();
 
-        assertEquals(-1, actual);
+        assertEquals(165807936, actual);
     }
-//
-//    @Test
-//    public void Day1_Part2_Practice() {
-//        int actual = new Day1(USING_PRACTICE_INPUT)
-//                .part2();
-//
-//        assertEquals(6, actual);
-//    }
-//
-//    @Test
-//    public void Day1_Part2_Puzzle() {
-//        int actual = new Day1(USING_PUZZLE_INPUT)
-//                .part2();
-//
-//        assertEquals(5941, actual);
-//    }
+
+    @Test
+    public void Day1_Part2_Practice() {
+        int actual = new Day1(USING_PRACTICE_INPUT)
+                .part2();
+
+        assertEquals(193050, actual);
+    }
+
+    @Test
+    public void Day1_Part2_Puzzle() {
+        int actual = new Day1(USING_PUZZLE_INPUT)
+                .part2();
+
+        assertEquals(302342992, actual);
+    }
 }
