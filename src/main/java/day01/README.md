@@ -14,6 +14,8 @@ To save Christmas, the Elves need you to return with the supplies they need by D
 
 Collect stars by solving puzzles. Two puzzles will be made available on each day; the second puzzle is unlocked when you complete the first. Each puzzle grants one star. Good luck!
 
+---
+
 ### Part One
 
 There are only **six more types of things that the Elves need to find** and load on the train before it can depart. All of the crates, tanks, boxes, and bins are labeled with the ID number of the type of thing they contain; the Elves have even found a **list of each container's ID number (your puzzle input)** for you to reference.
