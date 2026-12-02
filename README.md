@@ -4,7 +4,7 @@
 |                        |   | Working&#160;Date | Puzzle                                                                             | Tack                                      | 
 |------------------------|---|-------------------|------------------------------------------------------------------------------------|-------------------------------------------|
 | ✨&#160;**Dec&#160;1**  | ⭐⭐ | Dec 1           | Identify the three most/least common IDs in the list.                          | `HashMap`                                        | 
-| ✨&#160;**Dec&#160;2**  | ⚪⚪ | Dec 2           | Determine distance traveled through a pattern| ASCII values                                    | 
+| ✨&#160;**Dec&#160;2**  | ⭐⚪ | Dec 2           | Determine distance traveled through a pattern| `ASCII`                                    | 
 | **Dec&#160;3**  | ⚪⚪ |            |  |                           | 
 | **Dec&#160;4**  | ⚪⚪ |            |   | | 
 | **Dec&#160;5**         | ⚪⚪ |                   |                                                                                    |                                           | 
