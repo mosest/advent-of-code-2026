@@ -4,7 +4,7 @@
 |                        |   | Working&#160;Date | Puzzle                                                                             | Tack                                      | 
 |------------------------|---|-------------------|------------------------------------------------------------------------------------|-------------------------------------------|
 | ✨&#160;**Dec&#160;1**  | ⭐⭐ | Dec 1           | Identify the three most/least common IDs in the list.                          | `HashMap`                                        | 
-| ✨&#160;**Dec&#160;2**  | ⚪⚪ | Dec 2           | |                                     | 
+| ✨&#160;**Dec&#160;2**  | ⚪⚪ | Dec 2           | Determine distance traveled through a pattern| ASCII values                                    | 
 | **Dec&#160;3**  | ⚪⚪ |            |  |                           | 
 | **Dec&#160;4**  | ⚪⚪ |            |   | | 
 | **Dec&#160;5**         | ⚪⚪ |                   |                                                                                    |                                           | 
@@ -31,10 +31,10 @@
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⭐⭐⚪⚪⚪      | ⭐⭐⚪⚪⚪    |
-| **Fun**         | ⭐⭐⭐⚪⚪      | ⭐⭐⭐⚪⚪   |
-| **Description** |           |           |
-| **Method**      |    | |
-| **Trip-Ups**    |           |            |
-|                 |           |         |
+| **Difficulty**  | ⭐⚪⚪⚪⚪      | ⚪⚪⚪⚪⚪    |
+| **Fun**         | ⭐⭐⭐⚪⚪      | ⚪⚪⚪⚪⚪   |
+| **Description** | Given a pattern and directions, determine distance traveled, including wrapping around the pattern to the beginning          | Maximize distance by altering pattern          |
+| **Method**      | I just used the ASCII values of 'a' through 'f'. Not very imaginative but easy peasy!   | I haven't started this one yet, but I'm thinking... maybe I can play with a node map??? |
+| **Trip-Ups**    | When choosing my starting character, I accidentally put it as 'r' even though I converted 'r' to 'a'. Silly          |            |
+|                 | I am tired tonight!! Part 2 will wait until probably Thursday, because tomorrow is busy busy for me. Finals!         |         |
 
