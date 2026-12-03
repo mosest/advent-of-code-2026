@@ -5,7 +5,7 @@
 |------------------------|---|-------------------|------------------------------------------------------------------------------------|-------------------------------------------|
 | ✨&#160;**Dec&#160;1**  | ⭐⭐ | Dec 1           | Identify the three most/least common IDs in the list.                          | `HashMap`                                        | 
 | ✨&#160;**Dec&#160;2**  | ⭐⭐ | Dec 2           | Determine distance traveled through a pattern| `ASCII` and math                                   | 
-| ✨&#160;**Dec&#160;3**  | ⚪⚪ | Dec 3           |  |                           | 
+| ✨&#160;**Dec&#160;3**  | ⭐⚪ | Dec 3           | Count squares in a 2D array | Traverse the array and treat your current position as the top-left of a square, then evaluate                         | 
 | **Dec&#160;4**  | ⚪⚪ |            |   | | 
 | **Dec&#160;5**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;6**         | ⚪⚪ |                   |                                                                                    |                                           | 
