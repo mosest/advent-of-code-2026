@@ -49,7 +49,7 @@
 | **Difficulty**  | ⭐⭐⭐⚪⚪      | ⚪⚪⚪⚪⚪    |
 | **Fun**         | ⭐⭐⭐⭐⚪ Arrays!!    | ⚪⚪⚪⚪⚪  |
 | **Description** | Given a 2D array of trees, find the trees that are laid out in a square on the grid; then count the number of squares     | Now find all the squares, even if they're not aligned with the grid!          |
-| **Method**      | The basics: a 2D char array and a handful of for-loops| |
-| **Trip-Ups**    | None       | I haven't completed it yet but here's my plan: rotate the grid and re-run the code from Part 1 on each rotation      |
+| **Method**      | The basics: a 2D char array and a handful of for-loops| I haven't completed it yet but here's my plan: rotate the grid and re-run the code from Part 1 on each rotation|
+| **Trip-Ups**    | None       | Sleep      |
 |                   | 🎵 *Garden In The Bones - Periphery*                                                                                                                            | 🎵 *Unseen - Driveways*                                                                                                                                                                                      |
 |                 | Classic AoC, we're at the 2D char arrays again! It's funny how every year I forget how to manipulate them. I always fall into the same row-column pitfalls. I guess because I'm rushing and not paying attention    |     |
