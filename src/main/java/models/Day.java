@@ -23,6 +23,12 @@ public class Day {
         }
     }
 
+    public Day(int givenNumLines, String givenFileName, boolean practice) {
+        IS_PRACTICE = practice;
+        INPUT_FILE_NAME = givenFileName;
+        INPUT_NUM_LINES = givenNumLines;
+    }
+
     public Day(int dayNumber, boolean practice) {
 
         String twoDigitDayNumber = String.format("%02d", dayNumber);

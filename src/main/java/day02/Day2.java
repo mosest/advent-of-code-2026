@@ -10,7 +10,7 @@ public class Day2 extends Day {
     private final String INPUT;
 
     public Day2(boolean practice) {
-        super(2, 1, 1, practice);
+        super(2, practice);
         INPUT = FileHelper.readIntoString(INPUT_FILE_NAME);
     }
 
