@@ -25,16 +25,18 @@
 | **Description** | Given a list of IDs, find the 3 most common IDs in the list.            | Find the 3 LEAST common IDs in the list.           |
 | **Method**      | Just a basic map   | |
 | **Trip-Ups**    | I'm rusty!! I debugged for a few mins before realizing I'd set the practice input to only use the first 10 lines. :P Tee hee.           |            |
+|   | 📺 *RuPaul's Drag Race, Season 18*    | 📺 *RuPaul's Drag Race, Season 18*   |
 |                 | Merry Christmas and happy Advent of Code!! I am so excited to be doing this again, it's my favorite time of year! <3            | I thought that the Part 2 spin would be to find the 30 most common IDs, but they flipped the sign on me.           |
 
 ### Day 2: Fulminating Farmland
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⭐⚪⚪⚪⚪      | ⚪⚪⚪⚪⚪    |
-| **Fun**         | ⭐⭐⭐⚪⚪      | ⚪⚪⚪⚪⚪   |
+| **Difficulty**  | ⭐⚪⚪⚪⚪      | ⭐⭐⚪⚪⚪    |
+| **Fun**         | ⭐⭐⭐⚪⚪      | ⭐⭐⭐⭐⚪   |
 | **Description** | Given a pattern and directions, determine distance traveled, including wrapping around the pattern to the beginning          | Maximize distance by altering pattern          |
-| **Method**      | I just used the ASCII values of 'a' through 'f'. Not very imaginative but easy peasy!   | I haven't started this one yet, but I'm thinking... maybe I can play with a node map??? |
-| **Trip-Ups**    | When choosing my starting character, I accidentally put it as 'r' even though I converted 'r' to 'a'. Silly          |            |
-|                 | I am tired tonight!! Part 2 will wait until probably Thursday, because tomorrow is busy busy for me. Finals!         |         |
+| **Method**      | I just used the ASCII values of 'a' through 'f'. Not very imaginative but easy peasy!   | I ended up just making a `<Char, Integer> HashMap` to tie each color to its occurrence count, then mostly just multiplied by 6 a lot. |
+| **Trip-Ups**    | When choosing my starting character, I accidentally put it as 'r' even though I converted 'r' to 'a'. Silly          | Trying to clean up some code and swapped a `<= 0` to a `< 0`. Rrrrgh. Also math troubles. Shoulda written more tests for the small stuff.          |
+|                   | 📺 *Psych, Season 01*                                                                                                                              | 🎵 *Dirty Bombs - Grayscale*                                                                                                                                                                                      |
+|                 | I am tired tonight!! Part 2 will wait until probably Thursday, because tomorrow is busy busy for me. Finals!         | I liked this one!! I love the ones where you can use math to avoid a lot of iterations.          |
 
