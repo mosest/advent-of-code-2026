@@ -46,10 +46,10 @@
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⭐⭐⭐⚪⚪      | ⚪⚪⚪⚪⚪    |
-| **Fun**         | ⭐⭐⭐⭐⚪ Arrays!!    | ⚪⚪⚪⚪⚪  |
+| **Difficulty**  | ⭐⭐⭐⚪⚪      | ⭐⭐⭐⭐⚪ Beer + math did not mix on this day LOL  |
+| **Fun**         | ⭐⭐⭐⭐⚪ Arrays!!    | ⭐⭐⭐⭐⭐ I love it when I get to rubber-duck with people on the whiteboard ☺️ |
 | **Description** | Given a 2D array of trees, find the trees that are laid out in a square on the grid; then count the number of squares     | Now find all the squares, even if they're not aligned with the grid!          |
-| **Method**      | The basics: a 2D char array and a handful of for-loops| I haven't completed it yet but here's my plan: rotate the grid and re-run the code from Part 1 on each rotation|
-| **Trip-Ups**    | None       | Sleep      |
-|                   | 🎵 *Garden In The Bones - Periphery*                                                                                                                            | 🎥 *O Brother, Where Art Thou*                                                                                                                                                                                      |
+| **Method**      | The basics: a 2D char array and a handful of for-loops| An extra for-loop that goes through degree of rotation <br><br>(Basically, degree of rotation is how much of a travel distance I split up as movement in the X axis vs Y axis)<br><br>A system of equations in order to get the actual coordinates of the 4 trees|
+| **Trip-Ups**    | None       | (1) For the life of me I couldn't figure out the indexes for checking rotated squares!<br/><br>(2) I started my `sideLength` at 2 like I did in part 1, but then the way I did my rotation using that value actually precluded me from getting the 2x2 rotated squares     |
+|                   | 🎵 *Garden In The Bones - Periphery*                                                                                                                            | 🎥 *O Brother, Where Art Thou* <br><br> 🎵 *1980s - Ethan Dufault*                                                                                                                                                                                    |
 |                 | Classic AoC, we're at the 2D char arrays again! It's funny how every year I forget how to manipulate them. I always fall into the same row-column pitfalls. I guess because I'm rushing and not paying attention    | Drink: <br><br>(1) when a character says a word with 3+ syllables; <br>(2) when Dapper Dan Pomade shows up or is mentioned; <br>(3) when a folk song starts; <br>(4) when Everett fusses over his hair; <br>(5) when Everett tells a clear lie; <br>(6) when you spot an obvious nod to The Odyssey. <br><br>Finish your drink upon: "I'm not sure that's Pete" |
