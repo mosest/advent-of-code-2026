@@ -5,7 +5,7 @@
 |------------------------|---|-------------------|------------------------------------------------------------------------------------|-------------------------------------------|
 | ✨&#160;**Dec&#160;1**  | ⭐⭐ | Dec 1           | Identify the three most/least common IDs in the list.                          | `HashMap`                                        | 
 | ✨&#160;**Dec&#160;2**  | ⭐⭐ | Dec 2           | Determine distance traveled through a pattern| `ASCII` and math                                   | 
-| ✨&#160;**Dec&#160;3**  | ⭐⚪ | Dec 3           | Count squares in a 2D array | Traverse the array and treat your current position as the top-left of a square, then evaluate                         | 
+| ✨&#160;**Dec&#160;3**  | ⭐⭐ | Dec 3<br>Dec 4<br>Dec 5          | Count squares in a 2D array | Traverse the array and treat your current position as the top-left of a square, then evaluate                         | 
 | **Dec&#160;4**  | ⚪⚪ |            |   | | 
 | **Dec&#160;5**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;6**         | ⚪⚪ |                   |                                                                                    |                                           | 
@@ -46,8 +46,8 @@
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⭐⭐⭐⚪⚪      | ⭐⭐⭐⭐⚪ Beer + math did not mix on this day LOL  |
-| **Fun**         | ⭐⭐⭐⭐⚪ Arrays!!    | ⭐⭐⭐⭐⭐ I love it when I get to rubber-duck with people on the whiteboard ☺️ |
+| **Difficulty**  | ⭐⭐⚪⚪⚪      | ⭐⭐⭐⭐⚪ Beer + math did not mix on this day LOL  |
+| **Fun**         | ⭐⭐⭐⭐⚪    | ⭐⭐⭐⭐⭐ I love it when I get to rubber-duck with people on the whiteboard ☺️ |
 | **Description** | Given a 2D array of trees, find the trees that are laid out in a square on the grid; then count the number of squares     | Now find all the squares, even if they're not aligned with the grid!          |
 | **Method**      | The basics: a 2D char array and a handful of for-loops| An extra for-loop that goes through degree of rotation <br><br>(Basically, degree of rotation is how much of a travel distance I split up as movement in the X axis vs Y axis)<br><br>A system of equations in order to get the actual coordinates of the 4 trees|
 | **Trip-Ups**    | None       | (1) For the life of me I couldn't figure out the indexes for checking rotated squares!<br/><br>(2) I started my `sideLength` at 2 like I did in part 1, but then the way I did my rotation using that value actually precluded me from getting the 2x2 rotated squares     |
