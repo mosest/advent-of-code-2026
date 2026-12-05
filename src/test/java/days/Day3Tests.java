@@ -4,6 +4,7 @@ import day03.Day3;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
 public class Day3Tests {
 
@@ -124,7 +125,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice04() {
-        int actual = new Day3(5, "day03-part2-practice04-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(7, "day03-part2-practice04-squares1.txt", USING_PRACTICE_INPUT)
                 .part2();
 
         assertEquals(1, actual);
@@ -163,10 +164,20 @@ public class Day3Tests {
     }
 
     @Test
+    public void Day3_Part2_Practice09() {
+        int actual = new Day3(8, "day03-part2-practice09-squares1.txt", USING_PRACTICE_INPUT)
+                .part2();
+
+        assertEquals(1, actual);
+    }
+
+    @Test
     public void Day3_Part2_Puzzle() {
         int actual = new Day3(USING_PUZZLE_INPUT)
                 .part2();
 
-        assertEquals(-1, actual);
+        assertNotEquals(1899, actual, "Too high!");
+        assertNotEquals(1551, actual, "Too low!");
+        assertEquals(1573, actual);
     }
 }
