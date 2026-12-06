@@ -40,8 +40,6 @@
 |                   | 📺 *Psych, Season 01*                                                                                                                              | 🎵 *Dirty Bombs - Grayscale*                                                                                                                                                                                      |
 |                 | I am tired tonight!! Part 2 will wait until probably Thursday, because tomorrow is busy busy for me. Finals!         | I liked this one!! I love the ones where you can use math to avoid a lot of iterations.          |
 
----
-
 ### Day 3: Foggy Forest
 
 |                 | Part One    | Part Two   |
@@ -53,3 +51,39 @@
 | **Trip-Ups**    | None       | (1) For the life of me I couldn't figure out the indexes for checking rotated squares!<br/><br>(2) I started my `sideLength` at 2 like I did in part 1, but then the way I did my rotation using that value actually precluded me from getting the 2x2 rotated squares     |
 |                   | 🎵 *Garden In The Bones - Periphery*                                                                                                                            | 🎥 *O Brother, Where Art Thou* <br><br> 🎵 *1980s - Ethan Dufault*                                                                                                                                                                                    |
 |                 | Classic AoC, we're at the 2D char arrays again! It's funny how every year I forget how to manipulate them. I always fall into the same row-column pitfalls. I guess because I'm rushing and not paying attention    | Drink: <br><br>(1) when a character says a word with 3+ syllables; <br>(2) when Dapper Dan Pomade shows up or is mentioned; <br>(3) when a folk song starts; <br>(4) when Everett fusses over his hair; <br>(5) when Everett tells a clear lie; <br>(6) when you spot an obvious nod to The Odyssey. <br><br>Finish your drink upon: "I'm not sure that's Pete" |
+
+### Day 4: Perilous Pier
+
+|                 | Part One    | Part Two   |
+|-----------------|-------------|------------|
+| **Difficulty**  | ⚪⚪⚪⚪⚪      | ⚪⚪⚪⚪⚪ |
+| **Fun**         | ⚪⚪⚪⚪⚪    | ⚪⚪⚪⚪⚪ ️ |
+| **Description** |     |          |
+| **Method**      | | |
+| **Trip-Ups**    |       |   |
+|                   | 🎵 *X - Y*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
+|                 || |
+
+
+
+[//]: # (### Day 4: Perilous Pier)
+
+[//]: # ()
+[//]: # (|                 | Part One    | Part Two   |)
+
+[//]: # (|-----------------|-------------|------------|)
+
+[//]: # (| **Difficulty**  | ⚪⚪⚪⚪⚪      | ⚪⚪⚪⚪⚪ |)
+
+[//]: # (| **Fun**         | ⚪⚪⚪⚪⚪    | ⚪⚪⚪⚪⚪ ️ |)
+
+[//]: # (| **Description** |     |          |)
+
+[//]: # (| **Method**      | | |)
+
+[//]: # (| **Trip-Ups**    |       |   |)
+
+[//]: # (|                   | 🎵 *X - Y*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |)
+
+[//]: # (|                 || |)
+
