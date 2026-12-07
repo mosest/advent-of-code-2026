@@ -6,7 +6,7 @@
 | ✨&#160;**Dec&#160;1**  | ⭐⭐ | Dec 1           | Identify the three most/least common IDs in the list.                          | `HashMap`                                        | 
 | ✨&#160;**Dec&#160;2**  | ⭐⭐ | Dec 2           | Determine distance traveled through a pattern| `ASCII` and math                                   | 
 | ✨&#160;**Dec&#160;3**  | ⭐⭐ | Dec 3<br>Dec 4<br>Dec 5          | Count squares in a 2D array | Traverse the array and treat your current position as the top-left of a square, then evaluate                         | 
-| **Dec&#160;4**  | ⚪⚪ |            |   | | 
+| ✨&#160;**Dec&#160;4**  | ⭐⚪ | Dec 5<br>Dec 6<br>Dec 7           | Count how few characters you need to print a string, with unknown `?`s  | Recursion| 
 | **Dec&#160;5**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;6**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;7**         | ⚪⚪ |                   |                                                                                    |                                           | 
@@ -56,13 +56,13 @@
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⚪⚪⚪⚪⚪      | ⚪⚪⚪⚪⚪ |
-| **Fun**         | ⚪⚪⚪⚪⚪    | ⚪⚪⚪⚪⚪ ️ |
-| **Description** |     |          |
-| **Method**      | | |
-| **Trip-Ups**    |       |   |
-|                   | 🎵 *X - Y*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
-|                 || |
+| **Difficulty**  | ⭐⭐⭐⭐⚪ Stubbornness is my downfall     | ⚪⚪⚪⚪⚪ |
+| **Fun**         | ⭐⭐⭐⚪⚪ Very enjoyable but I wouldn't skip the gym for it   | ⚪⚪⚪⚪⚪ ️ |
+| **Description** | Given a list of barcodes (ex. `??b?rg?b`), figure out how few characters are needed to print it, if the print loops  |          |
+| **Method**      | Recursion| |
+| **Trip-Ups**    | I banged my head against the wall for a couple days trying to get this to work with a for-loop and some string manipulation      |   |
+|                   | 🎵 *Scarlet - Periphery*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
+|                 | Today I learned that there is a subreddit for Advent of Code! I will visit it once I'm done with all the puzzles. Unfortunately my horrible pride just can't afford for any tactics to be spoiled. | |
 
 
 
