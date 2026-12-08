@@ -7,7 +7,7 @@
 | ✨&#160;**Dec&#160;2**  | ⭐⭐ | Dec 2           | Determine distance traveled through a pattern| `ASCII` and math                                   | 
 | ✨&#160;**Dec&#160;3**  | ⭐⭐ | Dec 3<br>Dec 4<br>Dec 5          | Count squares in a 2D array | Traverse the array and treat your current position as the top-left of a square, then evaluate                         | 
 | ✨&#160;**Dec&#160;4**  | ⭐⭐ | Dec 5<br>Dec 6<br>Dec 7           | Count how few characters you need to print a string, with unknown `?`s  | Recursion in Part 1; iteratively "stacking strings" in Part 2| 
-| ✨&#160;**Dec&#160;5**         | ⚪⚪ | Dec 7                  |                                                                                    |                                           | 
+| ✨&#160;**Dec&#160;5**         | ⭐⚪ | Dec 7                  |                                                                                    |                                           | 
 | **Dec&#160;6**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;7**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;8**         | ⚪⚪ |                   |                                                                                    |                                           | 
