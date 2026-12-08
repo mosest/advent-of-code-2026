@@ -68,13 +68,13 @@
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⚪⚪⚪⚪⚪      | ⚪⚪⚪⚪⚪ |
-| **Fun**         | ⚪⚪⚪⚪⚪    | ⚪⚪⚪⚪⚪ ️ |
-| **Description** |     |          |
-| **Method**      | | |
-| **Trip-Ups**    |       |   |
-|                   | 🎵 *X - Y*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
-|                 || |
+| **Difficulty**  | ⭐⭐⚪⚪⚪ A gentle puzzle   | ⚪⚪⚪⚪⚪ |
+| **Fun**         | ⭐⭐⭐⚪⚪| ⚪⚪⚪⚪⚪ ️ |
+| **Description** | Fancy microwave has fancy buttons. Find all the numbers you can reach by pressing exactly 3 buttons.    |          |
+| **Method**      | `class Button`, `enum ButtonType`, a triple for-loop for 3 buttons exactly | |
+| **Trip-Ups**    | Nothing! Just a little time and patience :)      |   |
+|                   | 🎵 *VICTORS Discography*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
+|                 | I'm tired and my arms hurt `(v_v' )`. Goodnight world 🌕| |
 
 [//]: # (### Day 4: Perilous Pier)
 

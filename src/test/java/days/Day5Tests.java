@@ -15,7 +15,7 @@ public class Day5Tests {
         int actual = new Day5(USING_PRACTICE_INPUT)
                 .part1();
 
-        assertEquals(-1, actual);
+        assertEquals(4268, actual);
     }
 
     @Test
@@ -23,7 +23,7 @@ public class Day5Tests {
         int actual = new Day5(USING_PUZZLE_INPUT)
                 .part1();
 
-        assertEquals(-1, actual);
+        assertEquals(20445, actual);
     }
 
     @Test
@@ -31,7 +31,7 @@ public class Day5Tests {
         int actual = new Day5(USING_PRACTICE_INPUT)
                 .part2();
 
-        assertEquals(-1, actual);
+        assertEquals(35332647, actual);
     }
 
     @Test
