@@ -7,19 +7,28 @@ import java.util.Arrays;
 
 public class Day4 extends Day {
 
-    private final String[] INPUT;
+    private final String[] PART_1_INPUT;
+    private final String PART_2_INPUT;
 
     public Day4(boolean practice) {
         super(4, 3985, 6, practice);
-        INPUT = FileHelper.readIntoArray_String(INPUT_FILE_NAME, INPUT_NUM_LINES);
+        PART_1_INPUT = FileHelper.readIntoArray_String(INPUT_FILE_NAME, INPUT_NUM_LINES);
+        PART_2_INPUT = FileHelper.readIntoString(INPUT_FILE_NAME);
+    }
+
+    // Constructor for tests
+    public Day4(int givenNumLines, String givenFileName) {
+        super(givenNumLines, givenFileName);
+        PART_1_INPUT = FileHelper.readIntoArray_String(INPUT_FILE_NAME, INPUT_NUM_LINES);
+        PART_2_INPUT = FileHelper.readIntoString(INPUT_FILE_NAME);
     }
 
     public int part1() {
-        return Arrays.stream(INPUT).map(Day4::trimEndQuestionMarks).mapToInt(Day4::evaluateBarcode).sum();
+        return Arrays.stream(PART_1_INPUT).map(Day4::trimEndQuestionMarks).mapToInt(Day4::evaluateBarcode).sum();
     }
 
     public int part2() {
-        return 13;
+        return someUnknowns_NoRecursion(PART_2_INPUT);
     }
 
     public static String trimEndQuestionMarks(String str) {
@@ -53,7 +62,7 @@ public class Day4 extends Day {
 
     // Recursive function to replace a ? with any of the 6 options, then see if that barcode gives us a smaller minChar length
 
-    // The key to this puzzle is: since recursion takes a super duper long time, do your best to remove how often it needs to recurse.
+    // The key to this puzzle is: since recursion takes a super duper long time, do your best to remove how deeply it needs to recurse.
     // My tricks were:
     //
     // (1) Trim End ?s
@@ -97,6 +106,54 @@ public class Day4 extends Day {
         }
 
         return smallestLength;
+    }
+
+    public static int someUnknowns_NoRecursion(String barcode) {
+
+        barcode = trimEndQuestionMarks(barcode);
+
+        for (int i = 1; i < barcode.length(); i++) {
+
+            String topStr = barcode.substring(0, i);
+            String bottomStr = barcode; // i don't want to besmirch the barcode and have it carry over into the next for-iteration
+
+            int bottomIndex = 0;
+            for (; bottomIndex < barcode.length(); bottomIndex++) {
+
+                // Stack the topStr on top of the bottomStr, and let gravity take its course.
+                // If one char is a ? and one is a non-?, the non-? squashes the ? and updates topStr and bottomStr both
+                // If topStr lands on top of bottomStr and there's literally no character there, that's fine. Don't update anything
+
+                char topChar = topStr.charAt(bottomIndex % i);
+                char bottomChar = bottomStr.charAt(bottomIndex);
+
+                if (topChar != '?' && bottomChar == '?')
+                    bottomStr = replaceAtIndex(bottomStr, bottomIndex, topChar);
+
+                if (topChar == '?' && bottomChar != '?')
+                    topStr = replaceAtIndex(topStr, bottomIndex % i, bottomChar);
+
+                // Break conditions:
+                // Top and bottom char are non-? and don't agree
+
+                if (topChar != '?' && bottomChar != '?' && topChar != bottomChar) {
+                    break; // Just increment i, this length of i won't fucking work
+                }
+            }
+
+            // (At this point, bottomIndex is how far we got in the string)
+
+            // Win cons:
+            // TopStr gets to the end of bottomStr. As in, bottomIndex is bigger than barcode.length. Return i in that case
+
+            if (bottomIndex >= barcode.length()) return i;
+        }
+
+        return barcode.length();
+    }
+
+    public static String replaceAtIndex(String strToUpdate, int index, char toInsert) {
+        return strToUpdate.substring(0, index) + toInsert + strToUpdate.substring(index + 1);
     }
 
     public static int noUnknowns(String barcode) {

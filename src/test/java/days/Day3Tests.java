@@ -13,7 +13,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice01() {
-        int actual = new Day3(5, "day03-part1-practice01-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part1-practice01-squares1.txt")
                 .part1();
 
         assertEquals(1, actual);
@@ -21,7 +21,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice02() {
-        int actual = new Day3(5, "day03-part1-practice02-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part1-practice02-squares1.txt")
                 .part1();
 
         assertEquals(1, actual);
@@ -29,7 +29,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice03() {
-        int actual = new Day3(5, "day03-part1-practice03-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part1-practice03-squares1.txt")
                 .part1();
 
         assertEquals(1, actual);
@@ -37,7 +37,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice04() {
-        int actual = new Day3(5, "day03-part1-practice04-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part1-practice04-squares1.txt")
                 .part1();
 
         assertEquals(1, actual);
@@ -45,7 +45,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice05() {
-        int actual = new Day3(4, "day03-part1-practice05-squares2.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(4, "day03-part1-practice05-squares2.txt")
                 .part1();
 
         assertEquals(2, actual);
@@ -53,7 +53,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice06() {
-        int actual = new Day3(5, "day03-part1-practice06-squares2.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part1-practice06-squares2.txt")
                 .part1();
 
         assertEquals(2, actual);
@@ -61,7 +61,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice07() {
-        int actual = new Day3(7, "day03-part1-practice07-squares2.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(7, "day03-part1-practice07-squares2.txt")
                 .part1();
 
         assertEquals(2, actual);
@@ -69,7 +69,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice08() {
-        int actual = new Day3(5, "day03-part1-practice08-squares2.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part1-practice08-squares2.txt")
                 .part1();
 
         assertEquals(2, actual);
@@ -77,7 +77,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice09() {
-        int actual = new Day3(5, "day03-part1-practice09-squares5.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part1-practice09-squares5.txt")
                 .part1();
 
         assertEquals(5, actual);
@@ -85,7 +85,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part1_Practice10() {
-        int actual = new Day3(5, "day03-part1-practice10-squares30.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part1-practice10-squares30.txt")
                 .part1();
 
         assertEquals(30, actual);
@@ -101,7 +101,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice01() {
-        int actual = new Day3(5, "day03-part2-practice01-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part2-practice01-squares1.txt")
                 .part2();
 
         assertEquals(1, actual);
@@ -109,7 +109,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice02() {
-        int actual = new Day3(5, "day03-part2-practice02-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part2-practice02-squares1.txt")
                 .part2();
 
         assertEquals(1, actual);
@@ -117,7 +117,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice03() {
-        int actual = new Day3(5, "day03-part2-practice03-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part2-practice03-squares1.txt")
                 .part2();
 
         assertEquals(1, actual);
@@ -125,7 +125,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice04() {
-        int actual = new Day3(7, "day03-part2-practice04-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(7, "day03-part2-practice04-squares1.txt")
                 .part2();
 
         assertEquals(1, actual);
@@ -133,7 +133,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice05() {
-        int actual = new Day3(7, "day03-part2-practice05-squares6.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(7, "day03-part2-practice05-squares6.txt")
                 .part2();
 
         assertEquals(6, actual);
@@ -141,7 +141,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice06() {
-        int actual = new Day3(7, "day03-part2-practice06-squares6.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(7, "day03-part2-practice06-squares6.txt")
                 .part2();
 
         assertEquals(6, actual);
@@ -149,7 +149,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice07() {
-        int actual = new Day3(5, "day03-part2-practice07-squares5.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(5, "day03-part2-practice07-squares5.txt")
                 .part2();
 
         assertEquals(5, actual);
@@ -157,7 +157,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice08() {
-        int actual = new Day3(7, "day03-part2-practice08-squares196.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(7, "day03-part2-practice08-squares196.txt")
                 .part2();
 
         assertEquals(196, actual);
@@ -165,7 +165,7 @@ public class Day3Tests {
 
     @Test
     public void Day3_Part2_Practice09() {
-        int actual = new Day3(8, "day03-part2-practice09-squares1.txt", USING_PRACTICE_INPUT)
+        int actual = new Day3(8, "day03-part2-practice09-squares1.txt")
                 .part2();
 
         assertEquals(1, actual);

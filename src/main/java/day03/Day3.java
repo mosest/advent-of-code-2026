@@ -13,8 +13,8 @@ public class Day3 extends Day {
     }
 
     // A useful constructor for all the freaking test cases they gave me, which all use their own input file!
-    public Day3(int numLines, String inputFileName, boolean practice) {
-        super(numLines, inputFileName, practice);
+    public Day3(int numLines, String inputFileName) {
+        super(numLines, inputFileName);
         INPUT = FileHelper.readIntoArray_Char_2D(INPUT_FILE_NAME, INPUT_NUM_LINES);
     }
 

@@ -23,8 +23,8 @@ public class Day {
         }
     }
 
-    public Day(int givenNumLines, String givenFileName, boolean practice) {
-        IS_PRACTICE = practice;
+    public Day(int givenNumLines, String givenFileName) {
+        IS_PRACTICE = true;
         INPUT_FILE_NAME = givenFileName;
         INPUT_NUM_LINES = givenNumLines;
     }

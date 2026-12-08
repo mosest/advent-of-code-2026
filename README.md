@@ -6,7 +6,7 @@
 | ✨&#160;**Dec&#160;1**  | ⭐⭐ | Dec 1           | Identify the three most/least common IDs in the list.                          | `HashMap`                                        | 
 | ✨&#160;**Dec&#160;2**  | ⭐⭐ | Dec 2           | Determine distance traveled through a pattern| `ASCII` and math                                   | 
 | ✨&#160;**Dec&#160;3**  | ⭐⭐ | Dec 3<br>Dec 4<br>Dec 5          | Count squares in a 2D array | Traverse the array and treat your current position as the top-left of a square, then evaluate                         | 
-| ✨&#160;**Dec&#160;4**  | ⭐⚪ | Dec 5<br>Dec 6<br>Dec 7           | Count how few characters you need to print a string, with unknown `?`s  | Recursion| 
+| ✨&#160;**Dec&#160;4**  | ⭐⭐ | Dec 5<br>Dec 6<br>Dec 7           | Count how few characters you need to print a string, with unknown `?`s  | Recursion| 
 | **Dec&#160;5**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;6**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;7**         | ⚪⚪ |                   |                                                                                    |                                           | 
@@ -56,13 +56,13 @@
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⭐⭐⭐⭐⚪ Stubbornness is my downfall     | ⚪⚪⚪⚪⚪ |
-| **Fun**         | ⭐⭐⭐⚪⚪ Very enjoyable but I wouldn't skip the gym for it   | ⚪⚪⚪⚪⚪ ️ |
-| **Description** | Given a list of barcodes (ex. `??b?rg?b`), figure out how few characters are needed to print it, if the print loops  |          |
-| **Method**      | Recursion| |
-| **Trip-Ups**    | I banged my head against the wall for a couple days trying to get this to work with a for-loop and some string manipulation      |   |
-|                   | 🎵 *Scarlet - Periphery*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
-|                 | Today I learned that there is a subreddit for Advent of Code! I will visit it once I'm done with all the puzzles. Unfortunately my horrible pride just can't afford for any tactics to be spoiled. | |
+| **Difficulty**  | ⭐⭐⭐⭐⚪ Stubbornness is my downfall     | ⭐⚪⚪⚪⚪ |
+| **Fun**         | ⭐⭐⭐⚪⚪ Very enjoyable but I wouldn't skip the gym for it   | ⭐⭐⭐⭐⚪ At peace; the evil (recursion) has been defeated |
+| **Description** | Given a list of barcodes (ex. `??b?rg?b`), figure out how few characters are needed to print it, if the print loops  | The list of barcodes is now one big barcode. I call this the recursion-breaker         |
+| **Method**      | Recursively replace a `?` with a letter already in the barcode| Iteratively take the first `i`-length substring and stack it on top of the barcode over and over. <br><br>If the char on top/bottom is a `?` and its partner isn't, just overwrite the `?` char and keep going. <br><br>If you've made it to the end of the barcode, `i` is a valid solution.|
+| **Trip-Ups**    | I banged my head against the wall for a couple days trying to get this to work with a for-loop and some string manipulation      | None  |
+|                   | 🎵 *Scarlet - Periphery*                                                                                                                            |  🎵 *Craving - Victors*                                                                                                                                                                                    |
+|                 | Today I learned that there is a subreddit for Advent of Code! I will visit it once I'm done with all the puzzles. Unfortunately my horrible pride just can't afford for any tactics to be spoiled. | I KNEW I didn't have to do recursion to win this one!!! I feel vindicated! I had to sell my soul a little bit in Part 1.|
 
 
 
