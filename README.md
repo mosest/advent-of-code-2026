@@ -6,9 +6,9 @@
 | ✨&#160;**Dec&#160;1**  | ⭐⭐ | Dec 1           | Identify the three most/least common IDs in the list.                          | `HashMap`                                        | 
 | ✨&#160;**Dec&#160;2**  | ⭐⭐ | Dec 2           | Determine distance traveled through a pattern| `ASCII` and math                                   | 
 | ✨&#160;**Dec&#160;3**  | ⭐⭐ | Dec 3<br>Dec 4<br>Dec 5          | Count squares in a 2D array | Traverse the array and treat your current position as the top-left of a square, then evaluate                         | 
-| ✨&#160;**Dec&#160;4**  | ⭐⭐ | Dec 5<br>Dec 6<br>Dec 7           | Count how few characters you need to print a string, with unknown `?`s  | Recursion in Part 1; iteratively "stacking strings" in Part 2| 
-| ✨&#160;**Dec&#160;5**         | ⭐⚪ | Dec 7                  |                                                                                    |                                           | 
-| **Dec&#160;6**         | ⚪⚪ |                   |                                                                                    |                                           | 
+| ✨&#160;**Dec&#160;4**  | ⭐⭐ | Dec 5<br>Dec 6<br>Dec 7           | Count how few characters you need to print a string, with unknown `?`s  | Recursion in Part 1<br><br>Iteratively "stacking strings" in Part 2| 
+| ✨&#160;**Dec&#160;5**         | ⭐⭐ | Dec 7 <br>Dec 8                 | Press buttons on a fancy microwave and find every number you could possibly end up with                                                                                   | Iterate through all button permutations and keep track with a `HashMap` to ensure distinction<br><br>Same process but with recursion in Part 2                                          | 
+| ✨&#160;**Dec&#160;6**         | ⚪⚪ | Dec 8                 |                                                                                    |                                           | 
 | **Dec&#160;7**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;8**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;9**         | ⚪⚪ |                   |                                                                                    |                                           | 
@@ -68,13 +68,25 @@
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⭐⭐⚪⚪⚪ A gentle puzzle   | ⚪⚪⚪⚪⚪ |
-| **Fun**         | ⭐⭐⭐⚪⚪| ⚪⚪⚪⚪⚪ ️ |
-| **Description** | Fancy microwave has fancy buttons. Find all the numbers you can reach by pressing exactly 3 buttons.    |          |
+| **Difficulty**  | ⭐⭐⚪⚪⚪ A gentle puzzle   | ⭐⚪⚪⚪⚪ I'm getting my sea legs! (Every time I say this phrase I want to say, "I'm getting my water wings!")|
+| **Fun**         | ⭐⭐⭐⚪⚪| ⭐⭐⭐⚪⚪ ️ |
+| **Description** | Fancy microwave has fancy buttons. Find all the numbers you can reach by pressing exactly 3 buttons.    | Press as many buttons as you want, but if there are more than 4 digits, the button will do nothing. Now find all possible outcomes         |
 | **Method**      | `class Button`, `enum ButtonType`, a triple for-loop for 3 buttons exactly | |
 | **Trip-Ups**    | Nothing! Just a little time and patience :)      |   |
-|                   | 🎵 *VICTORS Discography*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
-|                 | I'm tired and my arms hurt `(v_v' )`. Goodnight world 🌕| |
+|                   | 🎵 *VICTORS Discography*                                                                                                                            |  🎵 *Listening to nothing*                                                                                                                                                                                    |
+|                 | I'm tired and my arms hurt `(v_v' )`. Goodnight world 🌕| This was a quick one. I really love the easy days.|
+
+### Day 6: Obscured Airfield
+
+|                 | Part One    | Part Two   |
+|-----------------|-------------|------------|
+| **Difficulty**  | ⚪⚪⚪⚪⚪      | ⚪⚪⚪⚪⚪ |
+| **Fun**         | ⚪⚪⚪⚪⚪    | ⚪⚪⚪⚪⚪ ️ |
+| **Description** |     |          |
+| **Method**      | | |
+| **Trip-Ups**    |       |   |
+|                   | 🎵 *X - Y*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
+|                 || |
 
 [//]: # (### Day 4: Perilous Pier)
 

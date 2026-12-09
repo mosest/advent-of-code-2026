@@ -3,6 +3,7 @@ package day05;
 import models.Day;
 import util.FileHelper;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
@@ -39,7 +40,43 @@ public class Day5 extends Day {
     }
 
     public int part2() {
-        return 13;
+
+        HashMap<Integer, Integer> possibleOutcomes = new HashMap<>();
+        List<Button> buttons = Arrays.stream(INPUT.split("!")).map(Button::new).toList();
+
+        // Start at 0
+        recurseAndFillInMap(0, buttons, possibleOutcomes);
+
+        // Go every direction with it. 6 buttons, so 6 directions. Hopefully at least 4 different nodes result
+        // For each node, go 6 different directions
+        // For all those nodes, do it again.
+        // Once none of the node's nexts leads to a new node, stop exploring with that node
+
+        // This should give us what we need! Do we need to use a node or can we use a hashmap? i bet a hashmap would let us
+        // do what we need without having to create a whole nother class
+
+        // TODO TARA remember to add in the safety feature to the button class
+
+        return possibleOutcomes.keySet().stream().mapToInt(n -> n).sum();
+    }
+
+    public void recurseAndFillInMap(int start, List<Button> buttons, HashMap<Integer, Integer> map) {
+
+        // Hopefully passing a map is pass-by-reference and not pass-by-value. Please Java don't let me down!
+
+        // Base case: start is not new, so just cancel out of it
+        if (map.containsKey(start)) return;
+        else map.put(start, -1);
+
+        // Recursive case:
+        for (Button b : buttons) {
+            String next = b.act(start + "");
+
+            int nextValue = Integer.parseInt(next);
+
+            if (nextValue > 9999) continue;
+            recurseAndFillInMap(nextValue, buttons, map);
+        }
     }
 
     public int push3ButtonsOrdered(Button b1, Button b2, Button b3) {
@@ -150,3 +187,13 @@ enum ButtonType {
     CHANGE,
     OCTAL
 }
+
+//class OutcomeNode {
+//
+//    int value;
+//    List<OutcomeNode> nextNodes = new ArrayList<>();
+//
+//    OutcomeNode(int value) {
+//        this.value = value;
+//    }
+//}
