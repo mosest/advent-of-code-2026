@@ -81,6 +81,9 @@ public class Day6 extends Day {
         // Then, divide side length by 2 to get the "middle".
 
         // Then... then what? then what? then what? I have the middle.
+        // I guess I can figure out which ones are actual side pieces if they connect to another 3er and not a 4er
+        // And I can get the row right inside the edge if I build all the 4ers that were connected to 3ers.
+        // This is feeling a lot like that coding puzzle I did in high school where you terraform Mars
 
         return mostBeautifulKey;
     }
