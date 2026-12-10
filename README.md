@@ -84,7 +84,7 @@
 | **Fun**         | ⭐⭐⭐⭐⚪    | ⚪⚪⚪⚪⚪ ️ |
 | **Description** | Given nodes ("lights") and connections, figure out which light is right in the middle of the grid    |          |
 | **Method**      | Build a node map, and then remove outer nodes until only one remains| |
-| **Trip-Ups**    |       |   |
+| **Trip-Ups**    | Attempted to cut corners twice. Once, I didn't want to track the connections, only the number of connections, but then I realized that I would screw myself over if there were distincts. Then, I didn't want to make a Node class, so I tried to make it work with `Set`s and that was just too unwieldy.      |   |
 |                   | 🎵 *Silence again*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
 |                 | This one was fun too!! I really love when the trick isn't to know some secret programming tool but to puzzle it out.<br><br>Special thanks to Eddie, whose NyQuil-addled brain helped me figure out what to do here. | |
 
