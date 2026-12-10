@@ -4,7 +4,6 @@ import models.Day;
 import util.FileHelper;
 
 import java.util.*;
-import java.util.stream.Collectors;
 
 public class Day6 extends Day {
 
@@ -17,79 +16,150 @@ public class Day6 extends Day {
 
     public int part1() {
 
-        // Key = node, Value = nodes you can get to from it
-        // I would have just made it a node-to-count map but I have to worry about distincts (ugh)
-        HashMap<Integer, Set<Integer>> map = new HashMap<>();
+        BiNodeGrid grid = new BiNodeGrid();
 
         // Parse input
         for (String line : INPUT) {
 
             int a = Integer.parseInt(line.split("-")[0]);
-            Set<Integer> bs = Arrays.stream(line.split("-")[1].split(",")).map(Integer::parseInt).collect(Collectors.toSet());
+            int[] bs = Arrays.stream(line.split("-")[1].split(",")).mapToInt(Integer::parseInt).toArray();
 
-            // First handle a
-            if (map.containsKey(a) == false) {
-                map.put(a, bs);
-            } else {
-                map.get(a).addAll(bs);
-            }
-
-            // Then handle all the bs
-            for (int b : bs) {
-                if (map.containsKey(b) == false) {
-                    Set<Integer> s = new HashSet<>();
-                    s.add(a);
-                    map.put(b, s);
-                } else {
-                    map.get(b).add(a);
-                }
-            }
+            grid.addNode(a, bs);
         }
 
-        // Now traverse the weird structure we just made.
-        // I just need to find one that ... has the most connections? Maybe?
-
-        // So then, we would need a map where key is node, value is COUNT of connections? I guess I could try it...
-        // I don't want to build a node map unless i have to. But i also feel like if i cut a corner here they'll
-        // make me regret it in part 2
-
-        // Get max value and return key pertaining to it
-        int mostBeautifulKey = -1;
-        int max = -1;
-
-        for (Integer key : map.keySet()) {
-            Set<Integer> v = map.get(key);
-
-            max = Math.max(max, v.size());
-            if (max == v.size())
-                mostBeautifulKey = key;
-        }
-
-        // Commented out because it was a bad idea
-
-        // Hmm... what if you spit out all the ones that have the most connections? I can do a little trial and error
-//        for (Integer key : map.keySet()) {
-//            Set<Integer> v = map.get(key);
-//            if (max == v.size()) System.out.println("A good candidate is: " + key);
-//        }
-
-        // New plan:
-        // Clearly this actually does make a grid, so let's see.
-        // The ones with 2 connections are corner pieces. There should be 4.
-        // The ones with 3 connections are edge pieces. If you count all these, then divide by 4, you'll see the
-        //      side length of the grid (ASSUMPTION ALERT: is it a square? who knows?).
-        // Then, divide side length by 2 to get the "middle".
-
-        // Then... then what? then what? then what? I have the middle.
-        // I guess I can figure out which ones are actual side pieces if they connect to another 3er and not a 4er
-        // And I can get the row right inside the edge if I build all the 4ers that were connected to 3ers.
-        // This is feeling a lot like that coding puzzle I did in high school where you terraform Mars
-
-        return mostBeautifulKey;
+        return grid.findMiddleNode().value;
     }
 
     public int part2() {
 
         return -1;
+    }
+}
+
+// Bidirectional and bisexual
+class BiNode {
+
+    int value;
+    Set<BiNode> nexts = new HashSet<>();
+
+//    BiNode north;
+//    BiNode south;
+//    BiNode west;
+//    BiNode east;
+
+    BiNode(int value) {
+        this.value = value;
+    }
+
+    void print() {
+        System.out.print("(" + value + ")");
+    }
+
+    void printNexts() {
+        System.out.print("(" + value + ") is connected to ");
+        for (BiNode next : nexts) {
+            next.print();
+            System.out.print(" ");
+        }
+        System.out.println();
+    }
+
+    void addNext(BiNode notThis) {
+        nexts.add(notThis);
+    }
+
+    void sever() {
+        nexts.forEach(node -> node.nexts.remove(this));
+        nexts.clear();
+    }
+
+    int getValue() { return value; }
+    int getCount() { return nexts.size(); }
+
+    @Override
+    public boolean equals(Object notThis) {
+        return this.value == ((BiNode) notThis).getValue();
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(value);
+    }
+}
+
+class BiNodeGrid {
+
+    Set<BiNode> allNodes = new HashSet<>();
+    BiNode[][] grid = new BiNode[45][45]; // I got 45 from peeking at the input. sqrt(2026) ~ 45
+
+    BiNodeGrid() { }
+
+    void addNode(int nodeValue, int[] nextValues) {
+
+        allNodes.add(new BiNode(nodeValue));
+
+        BiNode a = get(nodeValue);
+        for (int v : nextValues) {
+            allNodes.add(new BiNode(v));
+            BiNode b = get(v);
+            pair(a, b);
+        }
+    }
+
+    BiNode get(int value) {
+        Optional<BiNode> search = allNodes.stream().filter(node -> node.getValue() == value).findAny();
+        return search.orElse(null);
+    }
+
+    void pair(BiNode a, BiNode b) {
+        if (a == b) System.out.println("Houston what the fuck??");
+        else {
+            b.addNext(a);
+            a.addNext(b);
+        }
+    }
+
+    void print() {
+        System.out.println("Printing grid...");
+        for (BiNode n : allNodes) {
+            n.printNexts();
+            System.out.println();
+        }
+    }
+
+    List<BiNode> getOuterNodes() {
+        return allNodes.stream().filter(node -> node.getCount() < 4).toList();
+    }
+
+    List<BiNode> getInnerNodes() {
+        return allNodes.stream().filter(node -> node.getCount() == 4).toList();
+    }
+
+    void removeOuterNodes() {
+
+        // Start by just printing them
+        System.out.println("Removing outer nodes ...");
+
+        System.out.println("\nOuter nodes are: ");
+        List<BiNode> outers = getOuterNodes();
+        outers.forEach(BiNode::printNexts);
+
+        // Then, go through all the outer nodes and remove all their connections
+        outers.forEach(BiNode::sever);
+
+        // Then, remove them from the allNodes list
+        outers.forEach(allNodes::remove); // I would have used mySet.removeAll(outers), but IDE said it would work slowly because it's set-on-set violence
+
+        // Then, for good measure, print the grid again :)
+        print();
+    }
+
+    BiNode findMiddleNode() {
+
+        while (allNodes.size() > 1) {
+            removeOuterNodes();
+        }
+
+        return allNodes.stream().findFirst().get();
     }
 }

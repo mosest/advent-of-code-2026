@@ -7,8 +7,8 @@
 | ✨&#160;**Dec&#160;2**  | ⭐⭐ | Dec 2           | Determine distance traveled through a pattern| `ASCII` and math                                   | 
 | ✨&#160;**Dec&#160;3**  | ⭐⭐ | Dec 3<br>Dec 4<br>Dec 5          | Count squares in a 2D array | Traverse the array and treat your current position as the top-left of a square, then evaluate                         | 
 | ✨&#160;**Dec&#160;4**  | ⭐⭐ | Dec 5<br>Dec 6<br>Dec 7           | Count how few characters you need to print a string, with unknown `?`s  | Recursion in Part 1<br><br>Iteratively "stacking strings" in Part 2| 
-| ✨&#160;**Dec&#160;5**         | ⭐⭐ | Dec 7 <br>Dec 8                 | Press buttons on a fancy microwave and find every number you could possibly end up with                                                                                   | Iterate through all button permutations and keep track with a `HashMap` to ensure distinction<br><br>Same process but with recursion in Part 2                                          | 
-| ✨&#160;**Dec&#160;6**         | ⚪⚪ | Dec 8                 |                                                                                    |                                           | 
+| ✨&#160;**Dec&#160;5**         | ⭐⭐ | Dec 7<br>Dec 8                 | Press buttons on a fancy microwave and find every number you could possibly end up with                                                                                   | Iterate through all button permutations and keep track with a `HashMap` to ensure distinction<br><br>Same process but with recursion in Part 2                                          | 
+| ✨&#160;**Dec&#160;6**         | ⭐⚪ | Dec 8<br>Dec 9               | Given nodes ("lights") and connections, figure out which light is right in the middle of the grid                                                                                   | Remove all outer nodes until one remains<br><br><br>TBA                                          | 
 | **Dec&#160;7**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;8**         | ⚪⚪ |                   |                                                                                    |                                           | 
 | **Dec&#160;9**         | ⚪⚪ |                   |                                                                                    |                                           | 
@@ -80,13 +80,13 @@
 
 |                 | Part One    | Part Two   |
 |-----------------|-------------|------------|
-| **Difficulty**  | ⚪⚪⚪⚪⚪      | ⚪⚪⚪⚪⚪ |
-| **Fun**         | ⚪⚪⚪⚪⚪    | ⚪⚪⚪⚪⚪ ️ |
-| **Description** |     |          |
-| **Method**      | | |
+| **Difficulty**  | ⭐⭐⭐⭐⚪      | ⚪⚪⚪⚪⚪ |
+| **Fun**         | ⭐⭐⭐⭐⚪    | ⚪⚪⚪⚪⚪ ️ |
+| **Description** | Given nodes ("lights") and connections, figure out which light is right in the middle of the grid    |          |
+| **Method**      | Build a node map, and then remove outer nodes until only one remains| |
 | **Trip-Ups**    |       |   |
-|                   | 🎵 *X - Y*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
-|                 || |
+|                   | 🎵 *Silence again*                                                                                                                            |  🎵 *X - Y*                                                                                                                                                                                    |
+|                 | This one was fun too!! I really love when the trick isn't to know some secret programming tool but to puzzle it out.<br><br>Special thanks to Eddie, whose NyQuil-addled brain helped me figure out what to do here. | |
 
 [//]: # (### Day 4: Perilous Pier)
 
